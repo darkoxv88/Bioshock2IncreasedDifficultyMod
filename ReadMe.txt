@@ -162,7 +162,6 @@ Changelog:
 
 -> Looting a killed Big Daddy now gives a little less Dollars
 -> Looting a killed Big Sister now gives a little less Dollars
--> Explosive Barrel damage increased by 10%
 -> Splicers in the the first area (Prelude) take 8% less damage
 -> Thuggish Splicers take 5% less damage (excluding the ones in the first area (Prelude))
 -> Leadhead Splicers take 12% less damage (excluding the ones in the first area (Prelude))
@@ -231,6 +230,7 @@ Recommended to install the following: RemasteredGameMapChanges or OriginalGameMa
 
 Changelog:
 
+-> Explosive Barrel damage decreased by 4%
 -> Looting gives a bit less resources
 -> Hacking: increases the needle speed by 2 units (depending on the original speed the increase is about 6.5%-11.2%)
 -> Changed some Hacking zones in the fourth area (Paupers Drop)
@@ -504,15 +504,27 @@ Recommended to install the following: RemasteredGameMapChanges or OriginalGameMa
 
 Changelog:
 
+-> Explosive Barrel damage decreased by 30%
 -> Looting gives a bit less resources
--> Reduced the Eve Hypo and First Aid Kit To Ease probabilities by 5% (there is less of a chance the enemies will drop these items)
--> Reduced the Weapon Ammo To Ease probabilities by 5% (When low on Weapon Ammo, there is less of a chance the enemies will drop it)
+-> Reduced the Eve Hypo and First Aid Kit To Ease probabilities by 8% (there is less of a chance the enemies will drop these items)
+-> Reduced the Weapon Ammo To Ease probabilities by 8% (When low on Weapon Ammo, there is less of a chance the enemies will drop it)
 -> The cost of MedHypos and EveHypos is now calculated: BASE_COST * 2.18 * 1.28
 -> The cost of all Ammo is now calculated: BASE_COST * 2.18
 -> The cost of all Consumables is now calculated: BASE_COST * 2.18 * 1.14
--> Player: default (none Drill) melee swings damage reduced by 4%
--> Player: All Weapons damage reduced by 4%
--> Player: sets the damage taken multiplier to 1.46
+-> Houdini Splicers do 33% more damage to the Player
+-> Security bot takes 25% more damage
+-> Security bot does 33% more damage to the Player
+-> Reduced Security Bot damage against NPCs by 5%
+-> Mini-Turrets do 15% more damage to the Player
+-> Alpha Series melee damage against the Player increased by 10%
+-> Alpha Series ranged damage against the Player increased by 40%
+-> Player: Rivet Gun Rivet Ammo headshot damage multiplier decreased from 3.75 to 3.5
+-> Player: Rivet Gun Heavy Rivet Ammo headshot damage multiplier decreased from 3.15 to 3.01
+-> Player: Machine Gun (40Cal, Antipersonnel, Armor Piercing) Ammo headshot damage multiplier decreased from 1.45 to 1.33
+-> Player: Spear Gun (Spear, Rocket Spear, Trap Spear) Ammo headshot damage multiplier decreased from 2.38 to 2.05
+-> Player: Spear Gun Spear Ammo direct hit damage reduced by 3%
+-> Player: increased the Electric damage in water taken by 10%
+-> Player: sets the damage taken multiplier to 1.47
 
 
 *************************************************************************************************************************************************************
