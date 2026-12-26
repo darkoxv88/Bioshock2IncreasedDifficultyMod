@@ -511,7 +511,7 @@ Changelog:
 -> The cost of all Ammo is now calculated: BASE_COST * 2.18
 -> The cost of all Consumables is now calculated: BASE_COST * 2.18 * 1.14
 -> Explosive Barrel damage decreased by 30%
--> Houdini Splicers do 33% more damage to the Player
+-> Houdini Splicers do on average 33% more damage to the Player
 -> Security bot takes 25% more damage
 -> Security bot does 33% more damage to the Player
 -> Reduced Security Bot damage against NPCs by 5%
