@@ -498,7 +498,7 @@ Changelog:
 
 Difficulty17:
 
-Info: The base for this mod is Difficulty15
+Info: The base for this mod is Difficulty16
 
 Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
 
