@@ -522,7 +522,7 @@ Changelog:
 -> Player: Rivet Gun Heavy Rivet Ammo headshot damage multiplier decreased from 3.15 to 3.01
 -> Player: Machine Gun (40Cal, Antipersonnel, Armor Piercing) Ammo headshot damage multiplier decreased from 1.45 to 1.33
 -> Player: Spear Gun (Spear, Rocket Spear, Trap Spear) Ammo headshot damage multiplier decreased from 2.38 to 2.05
--> Player: Spear Gun Spear Ammo direct hit damage reduced by 3%
+-> Player: Spear Gun Spear Ammo damage reduced by 3%
 -> Player: increased the Electric damage in water taken by 10%
 -> Player: sets the damage taken multiplier to 1.47
 
