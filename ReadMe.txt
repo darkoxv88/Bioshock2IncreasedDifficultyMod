@@ -230,7 +230,6 @@ Recommended to install the following: RemasteredGameMapChanges or OriginalGameMa
 
 Changelog:
 
--> Explosive Barrel damage decreased by 4%
 -> Looting gives a bit less resources
 -> Hacking: increases the needle speed by 2 units (depending on the original speed the increase is about 6.5%-11.2%)
 -> Changed some Hacking zones in the fourth area (Paupers Drop)
@@ -239,6 +238,7 @@ Changelog:
 -> The cost of all Consumables is now calculated: BASE_COST * 1.7 * 1.12
 -> Reduced the Eve Hypo and First Aid Kit To Ease probabilities by 15% (there is less of a chance the enemies will drop these items)
 -> Reduced the Weapon Ammo To Ease probabilities by 10% (When low on Weapon Ammo, there is less of a chance the enemies will drop it)
+-> Explosive Barrel damage decreased by 4%
 -> All enemies take 11% less damage
 -> Big Sisters further take 4% less damage
 -> Reduced Security Bot damage against NPCs by around 4%
@@ -504,13 +504,13 @@ Recommended to install the following: RemasteredGameMapChanges or OriginalGameMa
 
 Changelog:
 
--> Explosive Barrel damage decreased by 30%
 -> Looting gives a bit less resources
 -> Reduced the Eve Hypo and First Aid Kit To Ease probabilities by 8% (there is less of a chance the enemies will drop these items)
 -> Reduced the Weapon Ammo To Ease probabilities by 8% (When low on Weapon Ammo, there is less of a chance the enemies will drop it)
 -> The cost of MedHypos and EveHypos is now calculated: BASE_COST * 2.18 * 1.28
 -> The cost of all Ammo is now calculated: BASE_COST * 2.18
 -> The cost of all Consumables is now calculated: BASE_COST * 2.18 * 1.14
+-> Explosive Barrel damage decreased by 30%
 -> Houdini Splicers do 33% more damage to the Player
 -> Security bot takes 25% more damage
 -> Security bot does 33% more damage to the Player
