@@ -1,6 +1,6 @@
 <ObjectDescriptors packageFileVersion="0" packageLicenseeVersion="0" platform="PC" xmlns:yaxlib="http://www.sinairv.com/yaxlib/">
   <Objects yaxlib:realtype="UPK.Utils.ObjectDescriptors.ObjectDescriptor[]">
-    <Object className="Texture2D" isAbstract="false">
+    <Object className="Texture2D" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101" platform="PS3">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -134,7 +134,7 @@
         </NamelessPropertyMapping>
       </NamelessPropertiesMappings>
     </Object>
-    <Object className="MaterialInstance" isAbstract="false">
+    <Object className="MaterialInstance" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -181,7 +181,7 @@
         <Property name="ReferencedTextures" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="MaterialInstanceConstant" isAbstract="false" parent="MaterialInstance">
+    <Object className="MaterialInstanceConstant" isAbstract="false" minByteCountBeforeProperties="0" parent="MaterialInstance">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="863.32995">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -197,7 +197,7 @@
       </NamelessPropertiesMappings>
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VectorParameterValues" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="805.101">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -265,7 +265,7 @@
           </Object>
         </Property>
         <Property name="TextureParameterValues" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="805.101">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -325,7 +325,7 @@
           </Object>
         </Property>
         <Property name="ScalarParameterValues" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="805.101">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -386,10 +386,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MaterialInstanceTimeVarying" isAbstract="false" parent="MaterialInstance">
+    <Object className="MaterialInstanceTimeVarying" isAbstract="false" minByteCountBeforeProperties="0" parent="MaterialInstance">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VectorParameterValues" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="ParameterValue" type="LinearColor" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -397,7 +397,7 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MaterialExpressionTextureSampleParameter2D" isAbstract="false">
+    <Object className="MaterialExpressionTextureSampleParameter2D" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -422,7 +422,7 @@
       </NamelessPropertiesMappings>
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Coordinates" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -444,7 +444,7 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MaterialExpressionVectorParameter" isAbstract="false">
+    <Object className="MaterialExpressionVectorParameter" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -470,7 +470,7 @@
         <Property name="DefaultValue" type="LinearColor" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RAnimNotify_AnimSpeech" isAbstract="false">
+    <Object className="RAnimNotify_AnimSpeech" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -480,7 +480,7 @@
         </NamelessPropertyMapping>
       </NamelessPropertiesMappings>
     </Object>
-    <Object className="RAnimNotify_CurveFloat" isAbstract="false">
+    <Object className="RAnimNotify_CurveFloat" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -490,7 +490,7 @@
         </NamelessPropertyMapping>
       </NamelessPropertiesMappings>
     </Object>
-    <Object className="AnimNotify_ForceField" isAbstract="false">
+    <Object className="AnimNotify_ForceField" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -500,7 +500,7 @@
         </NamelessPropertyMapping>
       </NamelessPropertiesMappings>
     </Object>
-    <Object className="RAnimNotify_MotionExtractionOffset" isAbstract="false">
+    <Object className="RAnimNotify_MotionExtractionOffset" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -509,7 +509,7 @@
         </NamelessPropertyMapping>
       </NamelessPropertiesMappings>
     </Object>
-    <Object className="RAnimNotify_Script" isAbstract="false">
+    <Object className="RAnimNotify_Script" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -535,7 +535,7 @@
         </NamelessPropertyMapping>
       </NamelessPropertiesMappings>
     </Object>
-    <Object className="AnimNotify_Sound" isAbstract="false">
+    <Object className="AnimNotify_Sound" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -561,7 +561,7 @@
         </NamelessPropertyMapping>
       </NamelessPropertiesMappings>
     </Object>
-    <Object className="RAnimNotify_SpawnParticleFX" isAbstract="false">
+    <Object className="RAnimNotify_SpawnParticleFX" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -572,7 +572,7 @@
         </NamelessPropertyMapping>
       </NamelessPropertiesMappings>
     </Object>
-    <Object className="RAnimNotify_StrikeContact" isAbstract="false">
+    <Object className="RAnimNotify_StrikeContact" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -583,7 +583,7 @@
       </NamelessPropertiesMappings>
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="DamageInfo" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="805.101">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -598,7 +598,7 @@
           </Object>
         </Property>
         <Property name="CapeInfo" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="805.101">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -612,7 +612,7 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="RAnimNotify_WhipTarget" isAbstract="false">
+    <Object className="RAnimNotify_WhipTarget" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -622,7 +622,7 @@
         </NamelessPropertyMapping>
       </NamelessPropertiesMappings>
     </Object>
-    <Object className="MaterialExpressionScalarParameter" isAbstract="false">
+    <Object className="MaterialExpressionScalarParameter" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -658,7 +658,7 @@
         </NamelessPropertyMapping>
       </NamelessPropertiesMappings>
     </Object>
-    <Object className="Material" isAbstract="false">
+    <Object className="Material" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -683,7 +683,7 @@
         <Property name="Expressions" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="ReferencedTextures" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="AnisotropicDirection" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -723,7 +723,7 @@
           </Object>
         </Property>
         <Property name="CustomLighting" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -768,7 +768,7 @@
           </Object>
         </Property>
         <Property name="CustomSkylightDiffuse" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -813,7 +813,7 @@
           </Object>
         </Property>
         <Property name="DiffuseColor" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -858,7 +858,7 @@
           </Object>
         </Property>
         <Property name="Distortion" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -898,7 +898,7 @@
           </Object>
         </Property>
         <Property name="EmissiveColor" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -938,7 +938,7 @@
           </Object>
         </Property>
         <Property name="FresnelMin" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -978,7 +978,7 @@
           </Object>
         </Property>
         <Property name="FresnelExponent" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1018,7 +1018,7 @@
           </Object>
         </Property>
         <Property name="FresnelExponent" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1058,7 +1058,7 @@
           </Object>
         </Property>
         <Property name="LightWrapping" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1098,7 +1098,7 @@
           </Object>
         </Property>
         <Property name="MetalMask" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1138,7 +1138,7 @@
           </Object>
         </Property>
         <Property name="SpecularColor" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1178,7 +1178,7 @@
           </Object>
         </Property>
         <Property name="SpecularPower2" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1218,7 +1218,7 @@
           </Object>
         </Property>
         <Property name="SpecularColor2" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1258,7 +1258,7 @@
           </Object>
         </Property>
         <Property name="SpecularPower" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1298,7 +1298,7 @@
           </Object>
         </Property>
         <Property name="SSSColor" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1339,7 +1339,7 @@
           </Object>
         </Property>
         <Property name="SSSNormal" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1380,7 +1380,7 @@
           </Object>
         </Property>
         <Property name="SSSMask" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1421,7 +1421,7 @@
           </Object>
         </Property>
         <Property name="SSSRadius" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1462,7 +1462,7 @@
           </Object>
         </Property>
         <Property name="TwoSidedLightingColor" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1507,7 +1507,7 @@
           </Object>
         </Property>
         <Property name="TwoSidedLightingMask" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1552,7 +1552,7 @@
           </Object>
         </Property>
         <Property name="Opacity" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1598,7 +1598,7 @@
           </Object>
         </Property>
         <Property name="OpacityMask" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1647,7 +1647,7 @@
           </Object>
         </Property>
         <Property name="Normal" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1696,7 +1696,7 @@
           </Object>
         </Property>
         <Property name="WorldPositionOffset" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1742,7 +1742,7 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MaterialExpressionStaticSwitchParameter" isAbstract="false">
+    <Object className="MaterialExpressionStaticSwitchParameter" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="807.104">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1768,7 +1768,7 @@
       </NamelessPropertiesMappings>
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="A" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1803,7 +1803,7 @@
           </Object>
         </Property>
         <Property name="B" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1839,7 +1839,7 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MaterialExpressionTextureSampleParameterCube" isAbstract="false">
+    <Object className="MaterialExpressionTextureSampleParameterCube" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="807.104">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1864,7 +1864,7 @@
       </NamelessPropertiesMappings>
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Coordinates" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1886,7 +1886,7 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MaterialExpressionTextureSampleParameterNormal" isAbstract="false">
+    <Object className="MaterialExpressionTextureSampleParameterNormal" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="807.104">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1911,7 +1911,7 @@
       </NamelessPropertiesMappings>
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Coordinates" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -1933,22 +1933,22 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="ObjectReferencer" isAbstract="false">
+    <Object className="ObjectReferencer" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ReferencedObjects" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RDialogueEvent" isAbstract="false">
+    <Object className="RDialogueEvent" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="OtherLangDuration" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RDialogueLine" isAbstract="false">
+    <Object className="RDialogueLine" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="DialogueEvents" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="SkeletalMesh" isAbstract="false">
+    <Object className="SkeletalMesh" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -2006,7 +2006,7 @@
         <Property name="ClothingTeleportRefBones" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="SkelControls" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="SkelMirrorTable" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -2022,7 +2022,7 @@
           </Object>
         </Property>
         <Property name="CharacterMirrorBones" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -2033,7 +2033,7 @@
           </Object>
         </Property>
         <Property name="LODInfo" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="805.101">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -2076,7 +2076,7 @@
             </NamelessPropertiesMappings>
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="TriangleSortSettings" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-                <Object isAbstract="false">
+                <Object isAbstract="false" minByteCountBeforeProperties="0">
                   <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
                     <NamelessPropertyMapping packageVersion="805.101">
                       <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -2116,7 +2116,7 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SkeletalMeshSocket" isAbstract="false">
+    <Object className="SkeletalMeshSocket" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -2136,68 +2136,68 @@
         </NamelessPropertyMapping>
       </NamelessPropertiesMappings>
     </Object>
-    <Object className="PhysicsAssetInstance" isAbstract="false">
+    <Object className="PhysicsAssetInstance" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Bodies" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="Constraints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="PhysicsAsset" isAbstract="false">
+    <Object className="PhysicsAsset" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="BoundsBodies" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="BodySetup" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="ConstraintSetup" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RFlapsAsset" isAbstract="false">
+    <Object className="RFlapsAsset" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ConstraintSetup" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="BodySetup" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RFlaps_BodySetup" isAbstract="false">
+    <Object className="RFlaps_BodySetup" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="FlapConstraintRefs" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="AnimTree" isAbstract="false">
+    <Object className="AnimTree" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="AnimTickArray" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="AnimNodeSequence" isAbstract="false">
+    <Object className="AnimNodeSequence" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ParentNodes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="SwfMovie" isAbstract="false">
+    <Object className="SwfMovie" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="References" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="Font" isAbstract="false">
+    <Object className="Font" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Characters" type="Array" itemType="FontCharacter" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="Textures" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="SkeletalMeshComponent" isAbstract="false">
+    <Object className="SkeletalMeshComponent" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="AnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="Materials" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="MorphTargetSet" isAbstract="false">
+    <Object className="MorphTargetSet" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Targets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="StaticMeshComponent" isAbstract="false">
+    <Object className="StaticMeshComponent" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Material" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="Materials" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="RenderOrderPriority" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="Group" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -2205,17 +2205,17 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="StaticMeshCollectionActor" isAbstract="false">
+    <Object className="StaticMeshCollectionActor" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StaticMeshComponents" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="SoundNodeWaveEvent" isAbstract="false">
+    <Object className="SoundNodeWaveEvent" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ChildNodes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="AnimSequence" isAbstract="false">
+    <Object className="AnimSequence" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -2294,10 +2294,10 @@
         <Property name="Tracks" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="TrackOffsets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="ReferenceOptions" type="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="End" type="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-                <Object isAbstract="false">
+                <Object isAbstract="false" minByteCountBeforeProperties="0">
                   <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
                     <NamelessPropertyMapping packageVersion="807.104">
                       <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -2343,7 +2343,7 @@
                 </Object>
               </Property>
               <Property name="Start" type="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-                <Object isAbstract="false">
+                <Object isAbstract="false" minByteCountBeforeProperties="0">
                   <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
                     <NamelessPropertyMapping packageVersion="807.104">
                       <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -2392,7 +2392,7 @@
           </Object>
         </Property>
         <Property name="Notifies" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
               <NamelessPropertyMapping packageVersion="807.104">
                 <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -2440,41 +2440,41 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="Emitter" isAbstract="false">
+    <Object className="Emitter" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="EmitterSpawnable" isAbstract="false">
+    <Object className="EmitterSpawnable" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ReferencedTextureGuids" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="AkAssetPack" isAbstract="false">
+    <Object className="AkAssetPack" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="AssetPackBanks" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="HmLightMappedSkeletalMeshComponent" isAbstract="false">
+    <Object className="HmLightMappedSkeletalMeshComponent" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Materials" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="ParticleSystem" isAbstract="false">
+    <Object className="ParticleSystem" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Emitters" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="LODDistances" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="ParticleSpriteEmitter" isAbstract="false">
+    <Object className="ParticleSpriteEmitter" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="LODLevels" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="ParticleModuleAcceleration" isAbstract="false">
+    <Object className="ParticleModuleAcceleration" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Acceleration" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LookupTable" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -2482,12 +2482,12 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="ParticleLODLevel" isAbstract="false">
+    <Object className="ParticleLODLevel" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Modules" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RAddContentPlayerCharacterMesh" isAbstract="false">
+    <Object className="RAddContentPlayerCharacterMesh" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -2522,20 +2522,20 @@
         <Property name="AnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RAddContentCharacterSelect" isAbstract="false">
+    <Object className="RAddContentCharacterSelect" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="FingersMesh" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="AnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RBatarang" isAbstract="false">
+    <Object className="RBatarang" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ThrowDirectionTypes" type="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="ThrowDirections" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-                <Object isAbstract="false">
+                <Object isAbstract="false" minByteCountBeforeProperties="0">
                   <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
                     <Property name="ThrowAnims" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
                   </Properties>
@@ -2546,22 +2546,13 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="RPawnPlayer" isAbstract="false">
+    <Object className="RPawnPlayer" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerAzrael" isAbstract="false">
-      <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
-        <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
-        <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
-        <Property name="EyeGlowColour" type="LinearColor" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
-        <Property name="HangingLOSCapeChecks" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
-        <Property name="HealthUpgrades" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
-      </Properties>
-    </Object>
-    <Object className="RPawnPlayer_Azrael" isAbstract="false">
+    <Object className="RPawnPlayerAzrael" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2570,7 +2561,16 @@
         <Property name="HealthUpgrades" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerBm" isAbstract="false">
+    <Object className="RPawnPlayer_Azrael" isAbstract="false" minByteCountBeforeProperties="0">
+      <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
+        <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
+        <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
+        <Property name="EyeGlowColour" type="LinearColor" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
+        <Property name="HangingLOSCapeChecks" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
+        <Property name="HealthUpgrades" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
+      </Properties>
+    </Object>
+    <Object className="RPawnPlayerBm" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="EyeGlowColour" type="LinearColor" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2579,7 +2579,7 @@
         <Property name="HealthUpgrades" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerBmBase" isAbstract="false">
+    <Object className="RPawnPlayerBmBase" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="EyeGlowColour" type="LinearColor" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2588,7 +2588,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="MPawnPlayerBatgirl" isAbstract="false">
+    <Object className="MPawnPlayerBatgirl" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="EyeGlowColour" type="LinearColor" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2597,7 +2597,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerCatwoman" isAbstract="false">
+    <Object className="RPawnPlayerCatwoman" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="EyeGlowColour" type="LinearColor" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2606,7 +2606,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerCatwomanDLC" isAbstract="false">
+    <Object className="RPawnPlayerCatwomanDLC" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="EyeGlowColour" type="LinearColor" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2615,7 +2615,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerCatwoman_Riddler" isAbstract="false">
+    <Object className="RPawnPlayerCatwoman_Riddler" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="EyeGlowColour" type="LinearColor" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2624,7 +2624,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerCatwomanBase" isAbstract="false">
+    <Object className="RPawnPlayerCatwomanBase" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="EyeGlowColour" type="LinearColor" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2633,7 +2633,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerCombat" isAbstract="false">
+    <Object className="RPawnPlayerCombat" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="CoverLOSCheckBones" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2641,7 +2641,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerConfig" isAbstract="false">
+    <Object className="RPawnPlayerConfig" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -2669,7 +2669,7 @@
         <Property name="CharacterSpecificAnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerFPS" isAbstract="false">
+    <Object className="RPawnPlayerFPS" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="CoverLOSCheckBones" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2677,7 +2677,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerJokerBase" isAbstract="false">
+    <Object className="RPawnPlayerJokerBase" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="CoverLOSCheckBones" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2685,7 +2685,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerNightwing" isAbstract="false">
+    <Object className="RPawnPlayerNightwing" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="CoverLOSCheckBones" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2693,7 +2693,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerNightwingDLC" isAbstract="false">
+    <Object className="RPawnPlayerNightwingDLC" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="CoverLOSCheckBones" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2701,7 +2701,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerNightwingBase" isAbstract="false">
+    <Object className="RPawnPlayerNightwingBase" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="CoverLOSCheckBones" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2709,7 +2709,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerRobin" isAbstract="false">
+    <Object className="RPawnPlayerRobin" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="CoverLOSCheckBones" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2717,7 +2717,7 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerRobinDLC" isAbstract="false">
+    <Object className="RPawnPlayerRobinDLC" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="CoverLOSCheckBones" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2725,21 +2725,21 @@
         <Property name="ExtraMeshes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RPawnPlayerSpeech" isAbstract="false">
+    <Object className="RPawnPlayerSpeech" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RSpecialMoveController" isAbstract="false">
+    <Object className="RSpecialMoveController" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="SpecialMove" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="SpecialMoves" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="RStealthTakedownStageQuickBase" isAbstract="false">
+    <Object className="RStealthTakedownStageQuickBase" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2748,10 +2748,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="RStealthTakeDownStage_TunnelGrateGrab" isAbstract="false">
+    <Object className="RStealthTakeDownStage_TunnelGrateGrab" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2760,10 +2760,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="RStealthTakeDownStage_VentAttack" isAbstract="false">
+    <Object className="RStealthTakeDownStage_VentAttack" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2772,35 +2772,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="RStealthTakeDownStage_GrabOnFloor" isAbstract="false">
+    <Object className="RStealthTakeDownStage_GrabOnFloor" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
-            <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
-              <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
-              <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
-              <Property name="CapeStateName" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
-            </Properties>
-          </Object>
-        </Property>
-      </Properties>
-    </Object>
-    <Object className="MStealthTakeDownStage_GlassBehindActor" isAbstract="false">
-      <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
-        <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
-            <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
-              <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
-              <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
-            </Properties>
-          </Object>
-        </Property>
-      </Properties>
-    </Object>
-    <Object className="RStealthTakeDownStage_GrabFromCrouch2" isAbstract="false">
-      <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
-        <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2810,10 +2785,22 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="RStealthTakeDownStage_CornerGrab" isAbstract="false">
+    <Object className="MStealthTakeDownStage_GlassBehindActor" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
+            <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
+              <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
+              <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
+            </Properties>
+          </Object>
+        </Property>
+      </Properties>
+    </Object>
+    <Object className="RStealthTakeDownStage_GrabFromCrouch2" isAbstract="false" minByteCountBeforeProperties="0">
+      <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
+        <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2823,10 +2810,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MNBStealthTakeDownStage_DoubleHead" isAbstract="false">
+    <Object className="RStealthTakeDownStage_CornerGrab" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2836,10 +2823,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MNBStealthTakeDownStage_DoubleLedgeAttack" isAbstract="false">
+    <Object className="MNBStealthTakeDownStage_DoubleHead" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2849,10 +2836,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MNBStealthTakeDownStage_GlassWallAttack" isAbstract="false">
+    <Object className="MNBStealthTakeDownStage_DoubleLedgeAttack" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2862,10 +2849,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MNBStealthTakeDownStage_GrabFromCrouchSuccess" isAbstract="false">
+    <Object className="MNBStealthTakeDownStage_GlassWallAttack" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2875,10 +2862,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MNBStealthTakedownStage_LRRailingTakedown" isAbstract="false">
+    <Object className="MNBStealthTakeDownStage_GrabFromCrouchSuccess" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2888,10 +2875,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MNBStealthTakeDownStage_TunnelGrateGrab" isAbstract="false">
+    <Object className="MNBStealthTakedownStage_LRRailingTakedown" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2901,10 +2888,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="MNBStealthTakeDownStage_VentAttack" isAbstract="false">
+    <Object className="MNBStealthTakeDownStage_TunnelGrateGrab" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2914,10 +2901,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="RBmStealthTakedownStage_LRRailingTakedown" isAbstract="false">
+    <Object className="MNBStealthTakeDownStage_VentAttack" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2927,10 +2914,23 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="RRbStealthTakeDownStage_DoubleHead" isAbstract="false">
+    <Object className="RBmStealthTakedownStage_LRRailingTakedown" isAbstract="false" minByteCountBeforeProperties="0">
+      <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
+        <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
+            <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
+              <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
+              <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
+              <Property name="CapeStateName" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
+            </Properties>
+          </Object>
+        </Property>
+      </Properties>
+    </Object>
+    <Object className="RRbStealthTakeDownStage_DoubleHead" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnimEx" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2940,10 +2940,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="RRbStealthTakeDownStage_GlassWallAttack" isAbstract="false">
+    <Object className="RRbStealthTakeDownStage_GlassWallAttack" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StageAnim" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="AttackerAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="VictimAnimation" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2953,10 +2953,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="RJokerGunGadgetBase" isAbstract="false">
+    <Object className="RJokerGunGadgetBase" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="AutoAimFireDirections" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="ThrowAnims" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -2964,13 +2964,13 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="InventoryAttributeDefinition" isAbstract="false">
+    <Object className="InventoryAttributeDefinition" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ContextResolverChain" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="ValueResolverChain" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="MissionDefinition" isAbstract="false">
+    <Object className="MissionDefinition" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Dependencies" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="ObjectiveDefs" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -2978,34 +2978,34 @@
         <Property name="SupportedRemoteEvents" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="MissionObjectiveSetDefinition" isAbstract="false">
+    <Object className="MissionObjectiveSetDefinition" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ObjectiveDefinitions" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="ShieldDefinition" isAbstract="false">
+    <Object className="ShieldDefinition" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="CustomPresentations" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="StatusEffectDefinition" isAbstract="false">
+    <Object className="StatusEffectDefinition" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="OnApplication" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="DisTweaksList" isAbstract="false">
+    <Object className="DisTweaksList" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="m_TweaksList" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="DisTweaks_InventoryItem_PlayerSpecific" isAbstract="false">
+    <Object className="DisTweaks_InventoryItem_PlayerSpecific" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="m_SupportedUpgrades" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="m_PawnItemAnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="m_ItemAnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="HmDestructibleBlueprint" isAbstract="false">
+    <Object className="HmDestructibleBlueprint" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="PieceBlueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="StateBlueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3013,20 +3013,20 @@
         <Property name="LinkBlueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="HmParticleSystemParameterCollection" isAbstract="false">
+    <Object className="HmParticleSystemParameterCollection" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Parameters" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnMeshSet" isAbstract="false">
+    <Object className="TnMeshSet" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="MeshParts" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnPlayerCharacterData" isAbstract="false">
+    <Object className="TnPlayerCharacterData" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Data" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="Factions" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
               <Property name="PrimaryColorCoords" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3036,25 +3036,25 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="TnSeqAct_TransformWorldProp" isAbstract="false">
+    <Object className="TnSeqAct_TransformWorldProp" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="InputLinks" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="OutputLinks" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnPlayerController" isAbstract="false">
+    <Object className="TnPlayerController" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="_EnemyPawnTypes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnSurvivalGenerator" isAbstract="false">
+    <Object className="TnSurvivalGenerator" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="PowerLevels" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnSurvivalZoneVolume" isAbstract="false">
+    <Object className="TnSurvivalZoneVolume" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ZoneChanges" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="SavedSelections" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3062,25 +3062,25 @@
         <Property name="PossibleSpawnPoints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnSurvivalActor" isAbstract="false">
+    <Object className="TnSurvivalActor" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="GeneralLootClassifications" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="BaseGoals" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TextureSet" isAbstract="false">
+    <Object className="TextureSet" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Intermediates" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnCampaignPlayerCharacterDescription" isAbstract="false">
+    <Object className="TnCampaignPlayerCharacterDescription" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="WeaponTypes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="Abilities" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="VehicleWeapons" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnTransformer" isAbstract="false">
+    <Object className="TnTransformer" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="AnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="BuffMaterials" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3090,10 +3090,10 @@
         <Property name="ToSecondaryFromCamAnims" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnWeaponData" isAbstract="false">
+    <Object className="TnWeaponData" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="HeatProperties" type="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="Modifiers" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3109,17 +3109,17 @@
         <Property name="FireForceFeedBackWaveforms" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="SkeletalMeshActor" isAbstract="false">
+    <Object className="SkeletalMeshActor" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Attached" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="SkeletalMeshActorMAT" isAbstract="false">
+    <Object className="SkeletalMeshActorMAT" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Attached" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnWeaponDataHoming" isAbstract="false">
+    <Object className="TnWeaponDataHoming" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="WeaponProjectiles" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="InstantHitDamage" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3129,17 +3129,17 @@
         <Property name="MinReloadPct" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnWeaponDataGrenadeBag" isAbstract="false">
+    <Object className="TnWeaponDataGrenadeBag" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="WeaponProjectiles" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="MaterialExpressionTree" isAbstract="false">
+    <Object className="MaterialExpressionTree" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Expressions" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="AnimSet" isAbstract="false">
+    <Object className="AnimSet" isAbstract="false" minByteCountBeforeProperties="0">
       <NamelessPropertiesMappings yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyMappingDescriptor[]">
         <NamelessPropertyMapping packageVersion="805.101">
           <NamelessProperties yaxlib:realtype="UPK.Utils.ObjectDescriptors.NamelessPropertyDescriptor[]">
@@ -3164,7 +3164,7 @@
         <Property name="TrackBoneNames" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnTankFormBlueprint" isAbstract="false">
+    <Object className="TnTankFormBlueprint" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Abilities" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="Blueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3174,12 +3174,12 @@
         <Property name="AnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnDamageTypeTankShell" isAbstract="false">
+    <Object className="TnDamageTypeTankShell" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="DamageDeathTypes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnCarFormBlueprint" isAbstract="false">
+    <Object className="TnCarFormBlueprint" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="HoverBlueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="CarBlueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3190,7 +3190,7 @@
         <Property name="AnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnTruckFormBlueprint" isAbstract="false">
+    <Object className="TnTruckFormBlueprint" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="HoverBlueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="CarBlueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3200,7 +3200,7 @@
         <Property name="AnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnPlaneFormBlueprint" isAbstract="false">
+    <Object className="TnPlaneFormBlueprint" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Abilities" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="FlyingVehicleBlueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3211,22 +3211,22 @@
         <Property name="RobotAnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAiCharacterDescription" isAbstract="false">
+    <Object className="TnAiCharacterDescription" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="WeaponTypes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnConditionalDeathSet" isAbstract="false">
+    <Object className="TnConditionalDeathSet" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="RequiredTypes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnDeathSet" isAbstract="false">
+    <Object className="TnDeathSet" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Deaths" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnWorldInfo" isAbstract="false">
+    <Object className="TnWorldInfo" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="WeaponReferences" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="EnabledSoundMixerPresets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3236,39 +3236,39 @@
         <Property name="SupportedIconicCharacters" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="Checkpoint" isAbstract="false">
+    <Object className="Checkpoint" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Actions" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnWeaponMesh" isAbstract="false">
+    <Object className="TnWeaponMesh" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="TemplateFireModeEffects" type="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false" />
+          <Object isAbstract="false" minByteCountBeforeProperties="0" />
         </Property>
         <Property name="BuffMaterials" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="TemplateGenericEffects" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="MuzzleFlashSockets" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnWeaponMeshVehicle" isAbstract="false">
+    <Object className="TnWeaponMeshVehicle" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="MuzzleSockets" type="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false" />
+          <Object isAbstract="false" minByteCountBeforeProperties="0" />
         </Property>
         <Property name="TemplateFireModeEffects" type="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false" />
+          <Object isAbstract="false" minByteCountBeforeProperties="0" />
         </Property>
         <Property name="BuffMaterials" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="TemplateGenericEffects" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnProjectileData" isAbstract="false">
+    <Object className="TnProjectileData" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Extensions" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnWeaponDataGrenadeLauncher" isAbstract="false">
+    <Object className="TnWeaponDataGrenadeLauncher" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="WeaponFireTypes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="WeaponProjectiles" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3276,73 +3276,73 @@
         <Property name="FireForceFeedbackWaveforms" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnProjectileDataHoming" isAbstract="false">
+    <Object className="TnProjectileDataHoming" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Extensions" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnProjectileDataGrenadeLauncher" isAbstract="false">
+    <Object className="TnProjectileDataGrenadeLauncher" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Extensions" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnCoopInfo" isAbstract="false">
+    <Object className="TnCoopInfo" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="PlayableCharacters" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAiCharacterDefinition" isAbstract="false">
+    <Object className="TnAiCharacterDefinition" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ActionOverrides" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="HmGoapActionSet" isAbstract="false">
+    <Object className="HmGoapActionSet" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="ActionBlueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAiActionShootAtTargetBlueprint" isAbstract="false">
+    <Object className="TnAiActionShootAtTargetBlueprint" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="CustomProceduralPreconditions" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="CostModulators" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="HmGoapGoalSet" isAbstract="false">
+    <Object className="HmGoapGoalSet" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="GoalBlueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAiActionShootFromTacticalBlueprint" isAbstract="false">
+    <Object className="TnAiActionShootFromTacticalBlueprint" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="CostModulators" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnTacticalPathNodePickerSensor" isAbstract="false">
+    <Object className="TnTacticalPathNodePickerSensor" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="WeaponClasses" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnTacticalPathNodePicker" isAbstract="false">
+    <Object className="TnTacticalPathNodePicker" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Evaluators" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAiActionOverrideWeaponClassPrimary" isAbstract="false">
+    <Object className="TnAiActionOverrideWeaponClassPrimary" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Weapons" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAiActionOverrideWeaponClassVehicle" isAbstract="false">
+    <Object className="TnAiActionOverrideWeaponClassVehicle" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Weapons" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnCampaignPlayerCharacterDescriptionReferencer" isAbstract="false">
+    <Object className="TnCampaignPlayerCharacterDescriptionReferencer" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="SupportedIconicCharacters" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAssetReferencesMultiplayer" isAbstract="false">
+    <Object className="TnAssetReferencesMultiplayer" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Voices" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="MeshSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3355,12 +3355,12 @@
         <Property name="Transformers" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnTransportActorNative" isAbstract="false">
+    <Object className="TnTransportActorNative" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnWeaponDataPlasmaCannon" isAbstract="false">
+    <Object className="TnWeaponDataPlasmaCannon" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="WeaponFireTypes" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="WeaponProjectiles" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
@@ -3371,154 +3371,154 @@
         <Property name="InstantHitMomentum" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAssetReferencesCampaign" isAbstract="false">
+    <Object className="TnAssetReferencesCampaign" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Weapons" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnWeaponDataRepair" isAbstract="false">
+    <Object className="TnWeaponDataRepair" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="InstantHitDamage" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="InstantHitDamageTypes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="ShotCost" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="HmCameraStrategy" isAbstract="false">
+    <Object className="HmCameraStrategy" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Behaviors" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="InterpData" isAbstract="false">
+    <Object className="InterpData" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Interp" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="InterpGroups" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnMeshSetActorMAT" isAbstract="false">
+    <Object className="TnMeshSetActorMAT" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Attached" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAiSniperBoosterEffects" isAbstract="false">
+    <Object className="TnAiSniperBoosterEffects" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Sockets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="HmDestructiblePieceBlueprint" isAbstract="false">
+    <Object className="HmDestructiblePieceBlueprint" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StateBlueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="HmDestructionStateBlueprint" isAbstract="false">
+    <Object className="HmDestructionStateBlueprint" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="EffectFactories" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="LinkBlueprints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnProjectileMangaRocketSoldier" isAbstract="false">
+    <Object className="TnProjectileMangaRocketSoldier" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="SeqAct_TnPawnFactory" isAbstract="false">
+    <Object className="SeqAct_TnPawnFactory" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="SpawnPoints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnSeqAct_MobSpawner" isAbstract="false">
+    <Object className="TnSeqAct_MobSpawner" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="SpawnPoints" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAnimNotify_ScaleBone" isAbstract="false">
+    <Object className="TnAnimNotify_ScaleBone" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="BoneNames" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAiJetSoldierPawn" isAbstract="false">
+    <Object className="TnAiJetSoldierPawn" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="JetBoosterAttachSocketNames" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnPlayerPawnSurvival" isAbstract="false">
+    <Object className="TnPlayerPawnSurvival" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Components" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnCustomCharacterOptions" isAbstract="false">
+    <Object className="TnCustomCharacterOptions" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="StoreOptionTypes" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnSurvivalDataStorePlayerCount" isAbstract="false">
+    <Object className="TnSurvivalDataStorePlayerCount" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="RequiredSensors" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnRobotBlockControllerData" isAbstract="false">
+    <Object className="TnRobotBlockControllerData" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="KnockoutOfBlockAnimArray" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnTransformerExtensionTrypticon" isAbstract="false">
+    <Object className="TnTransformerExtensionTrypticon" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="BackSockets" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnInsectFormBlueprint" isAbstract="false">
+    <Object className="TnInsectFormBlueprint" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="AnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnTRexFormBlueprint" isAbstract="false">
+    <Object className="TnTRexFormBlueprint" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="AnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="HmSoundEventSet" isAbstract="false">
+    <Object className="HmSoundEventSet" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="DialogCharacters" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="SkeletalMeshSkeleton" isAbstract="false">
+    <Object className="SkeletalMeshSkeleton" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Sockets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAnimTurnInPlace" isAbstract="false">
+    <Object className="TnAnimTurnInPlace" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="OffsetNodes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="PlayerNodes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnJumpTrajectoryBlend" isAbstract="false">
+    <Object className="TnJumpTrajectoryBlend" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="TriangleIndices" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="LandingAnimations" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAnimNodeBoneScaler" isAbstract="false">
+    <Object className="TnAnimNodeBoneScaler" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="SupportedBones" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="Scales" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="Indices" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnAnimNodeAimer" isAbstract="false">
+    <Object className="TnAnimNodeAimer" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Stances" type="Array" itemType="Name" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="TnLinearVelocityBlend" isAbstract="false">
+    <Object className="TnLinearVelocityBlend" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="TriangleIndices" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="AnimNodeSynch" isAbstract="false">
+    <Object className="AnimNodeSynch" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="Groups" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="SeqNodes" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3526,21 +3526,21 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="InterpGroup" isAbstract="false">
+    <Object className="InterpGroup" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="InterpTracks" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
         <Property name="GroupAnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="HmInterpolatedLightMappedSkeletalMeshComponent" isAbstract="false">
+    <Object className="HmInterpolatedLightMappedSkeletalMeshComponent" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="AnimSets" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
       </Properties>
     </Object>
-    <Object className="SeqAct_AttachToActor" isAbstract="false">
+    <Object className="SeqAct_AttachToActor" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3548,10 +3548,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_TnAiSetMoveToObjective" isAbstract="false">
+    <Object className="SeqAct_TnAiSetMoveToObjective" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3559,10 +3559,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="TnSeqAct_SpawnPickupRewards" isAbstract="false">
+    <Object className="TnSeqAct_SpawnPickupRewards" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3570,10 +3570,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="TnSeqAct_PlaySound" isAbstract="false">
+    <Object className="TnSeqAct_PlaySound" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3581,10 +3581,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_TnAddMarker" isAbstract="false">
+    <Object className="SeqAct_TnAddMarker" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3592,10 +3592,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_TnRemoveMarker" isAbstract="false">
+    <Object className="SeqAct_TnRemoveMarker" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3603,10 +3603,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_Interp" isAbstract="false">
+    <Object className="SeqAct_Interp" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3614,10 +3614,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_Destroy" isAbstract="false">
+    <Object className="SeqAct_Destroy" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3625,10 +3625,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_ToggleHidden" isAbstract="false">
+    <Object className="SeqAct_ToggleHidden" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3636,10 +3636,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_CauseDamage" isAbstract="false">
+    <Object className="SeqAct_CauseDamage" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3647,10 +3647,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_Conversation" isAbstract="false">
+    <Object className="SeqAct_Conversation" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3658,10 +3658,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_ForceFeedback" isAbstract="false">
+    <Object className="SeqAct_ForceFeedback" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3669,10 +3669,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_MutualExclusion" isAbstract="false">
+    <Object className="SeqAct_MutualExclusion" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3680,10 +3680,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_TnAiUseInteract" isAbstract="false">
+    <Object className="SeqAct_TnAiUseInteract" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3691,10 +3691,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_Toggle" isAbstract="false">
+    <Object className="SeqAct_Toggle" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3702,10 +3702,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_ToggleCinematicMode" isAbstract="false">
+    <Object className="SeqAct_ToggleCinematicMode" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3713,10 +3713,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="SeqAct_ToggleNavGate" isAbstract="false">
+    <Object className="SeqAct_ToggleNavGate" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>
@@ -3724,10 +3724,10 @@
         </Property>
       </Properties>
     </Object>
-    <Object className="TnSeqAct_ForceIntoForm" isAbstract="false">
+    <Object className="TnSeqAct_ForceIntoForm" isAbstract="false" minByteCountBeforeProperties="0">
       <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
         <Property name="VariableLinks" type="Array" itemType="Object" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false">
-          <Object isAbstract="false">
+          <Object isAbstract="false" minByteCountBeforeProperties="0">
             <Properties yaxlib:realtype="UPK.Utils.ObjectDescriptors.PropertyDescriptor[]">
               <Property name="LinkedVariables" type="Array" itemType="ObjectReference" propertyType="None" isTransient="false" isNative="false" isEditable="false" isDeprecated="false" />
             </Properties>

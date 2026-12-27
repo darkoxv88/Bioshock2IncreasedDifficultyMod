@@ -11,7 +11,7 @@ Here is what you have to do to get this mod to work correctly on Bioshock 2 orig
 3) Drag the "System" folder of the chosen difficulty folder into your 'steamapps/common/Bioshock 2/SP/Content' directory' and if it asks to overwrite, click overwrite everything.
   - NOTE: If the mod will not work you should also rename ConfigINI.ibf to ConfigINI.ibf.bak and move Localizedint.lbf to the System Folder.
 4) RECOMMENDED: for the Original version of the game I also changed some things in the Maps to make it harder. To apply this changes do the following:
-  - Download TFC Installer https://www.nexusmods.com/site/mods/588?tab=description extract it and run it
+  - Download TFC Installer (min version 2.5.4.0) https://www.nexusmods.com/site/mods/588?tab=description extract it and run it
   - Set the game directory "steamapps/common/Bioshock 2"
   - Chose the mod pack 'OriginalGameMapChanges' directory
   - Click the Update button
@@ -21,17 +21,32 @@ Here is what you have to do to get this mod to work correctly on Bioshock 2 orig
 
 
 
-RECOMMENDED:
-
 Here is what you have to do to get this mod to work correctly on the Bioshock 2 Remastered game.
 
 1) Go to your 'steamapps/common/BioShock 2 Remastered/ContentBaked/pc'
 2) Drag the "System" folder of the chosen difficulty folder into your 'steamapps/common/BioShock 2 Remastered/ContentBaked/pc' directory and if it asks to overwrite, click overwrite everything.
 	- NOTE: the game might move the mod files from the 'System' folder to its parent folder and in that case the game mod will still work.
-3) RECOMMENDED: for the Remastered version of the game I also changed some things in the Maps to make it harder. To apply this changes do the following:
+3) RECOMMENDED: for the Remastered version (min version 2.5.4.0) of the game I also changed some things in the Maps to make it harder. To apply this changes do the following:
   - Download TFC Installer https://www.nexusmods.com/site/mods/588?tab=description extract it and run it
   - Set the game directory "steamapps/common/Bioshock 2 Remastered"
   - Chose the mod pack 'RemasteredGameMapChanges' directory
+  - Click the Update button
+  - NOTE: multiple mod packages can be installed this way
+4) Now would you kindly start a new game since it is required to make this mod work correctly.
+
+
+
+RECOMMENDED:
+
+Here is what you have to do to get this mod to work correctly on the Bioshock 2 Remastered Legacy edition game.
+
+1) Go to your 'steamapps/common/BioShock 2 Remastered/ContentBaked/pc'
+2) Drag the "System" folder of the chosen difficulty folder into your 'steamapps/common/BioShock 2 Remastered/ContentBaked/pc' directory and if it asks to overwrite, click overwrite everything.
+	- NOTE: the game might move the mod files from the 'System' folder to its parent folder and in that case the game mod will still work.
+3) RECOMMENDED: for the Remastered version of the game I also changed some things in the Maps to make it harder. To apply this changes do the following:
+  - Download TFC Installer (min version 2.6.1.0) https://www.nexusmods.com/site/mods/588?tab=description extract it and run it
+  - Set the game directory "steamapps/common/Bioshock 2 Remastered"
+  - Chose the mod pack 'LegacyGameMapChanges' directory
   - Click the Update button
   - NOTE: multiple mod packages can be installed this way
 4) Now would you kindly start a new game since it is required to make this mod work correctly.
@@ -508,6 +523,7 @@ Changelog:
 -> Reduced the Eve Hypo and First Aid Kit To Ease probabilities by 8% (there is less of a chance the enemies will drop these items)
 -> Reduced the Weapon Ammo To Ease probabilities by 8% (When low on Weapon Ammo, there is less of a chance the enemies will drop it)
 -> The cost of MedHypos and EveHypos is now calculated: BASE_COST * 2.18 * 1.28
+-> Increased the BASE_COST for the Trap Spear and Rocket Spear Ammo by 25%
 -> The cost of all Ammo is now calculated: BASE_COST * 2.18
 -> The cost of all Consumables is now calculated: BASE_COST * 2.18 * 1.14
 -> Explosive Barrel damage decreased by 30%
@@ -521,10 +537,11 @@ Changelog:
 -> Player: Rivet Gun Rivet Ammo headshot damage multiplier decreased from 3.75 to 3.5
 -> Player: Rivet Gun Heavy Rivet Ammo headshot damage multiplier decreased from 3.15 to 3.01
 -> Player: Machine Gun (40Cal, Antipersonnel, Armor Piercing) Ammo headshot damage multiplier decreased from 1.45 to 1.33
--> Player: Spear Gun (Spear, Rocket Spear, Trap Spear) Ammo headshot damage multiplier decreased from 2.38 to 2.05
+-> Player: Spear Gun (Spear, Rocket Spear, Trap Spear) Ammo headshot damage multiplier decreased from 2.38 to 2.15
 -> Player: Spear Gun Spear Ammo damage reduced by 3%
 -> Player: increased the Electric damage in water taken by 10%
 -> Player: sets the damage taken multiplier to 1.47
+
 
 
 *************************************************************************************************************************************************************
@@ -554,6 +571,8 @@ Changelog Version1:
 -> Reduced the Ammo found in some pickups
 -> Bouncer Big Daddy in the third area (Ryan Amusements) now gives less Dollars
 -> Some static Corpses give less Dollars
+-> Hard difficulty: Eve cost multiplier increased from 1.3 to 1.45
+-> Hard difficulty: Dollar pickup multiplier decreased from 0.75 to 0.7 
 -> Player: maximum Dollars limit raised from 600 to 799
 -> Player: Rivet Gun Rivet Ammo maximum carry capacity increased from 60 to 72
 -> Player: Rivet Gun Trap Rivet Ammo maximum carry capacity increased from 24 to 36
