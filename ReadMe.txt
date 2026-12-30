@@ -74,8 +74,6 @@ Difficulty1:
 
 Info: 
 
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
-
 Changelog:
 
 -> Looting gives a lot less resources
@@ -109,8 +107,6 @@ Difficulty2:
 
 Info: The base for this mod is Difficulty1
 
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
-
 Changelog:
 
 -> Looting a killed enemy gives a little less resources in the first area (Prelude)
@@ -143,8 +139,6 @@ Difficulty3:
 
 Info: The base for this mod is Difficulty2
 
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
-
 Changelog:
 
 -> Reduced the amount of resources drop form the generic Ammo/Alt-Ammo drops
@@ -170,8 +164,6 @@ Changelog:
 Difficulty4:
 
 Info: The base for this mod is Difficulty3
-
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
 
 Changelog:
 
@@ -211,8 +203,6 @@ Info: The base for this mod is Difficulty4
 
 Exported as: Difficulty1_VeryHard
 
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
-
 Changelog:
 
 -> Looting a killed Splicer now has a 10% less chance of dropping Dollars
@@ -240,8 +230,6 @@ Changelog:
 Difficulty6:
 
 Info: The base for this mod is Difficulty5
-
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
 
 Changelog:
 
@@ -272,8 +260,6 @@ Difficulty7:
 
 Info: The base for this mod is Difficulty6
 
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
-
 Changelog:
 
 -> Looting gives a bit less resources
@@ -299,8 +285,6 @@ Difficulty8:
 
 Info: The base for this mod is Difficulty7
 
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
-
 Changelog:
 
 -> Looting gives a bit less resources
@@ -319,8 +303,6 @@ Changelog:
 Difficulty9:
 
 Info: The base for this mod is Difficulty8
-
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
 
 Changelog:
 
@@ -346,8 +328,6 @@ Info: The base for this mod is Difficulty9
 
 Exported as: Difficulty2_Expert
 
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
-
 Changelog:
 
 -> Looting gives a bit less resources
@@ -363,8 +343,6 @@ Changelog:
 Difficulty11:
 
 Info: The base for this mod is Difficulty10
-
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
 
 Changelog:
 
@@ -392,8 +370,6 @@ Difficulty12:
 
 Info: The base for this mod is Difficulty11
 
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
-
 Changelog:
 
 -> Looting gives a bit less resources
@@ -415,8 +391,6 @@ Difficulty13:
 
 Info: The base for this mod is Difficulty12
 
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
-
 Changelog:
 
 -> Looting gives a bit less resources
@@ -434,8 +408,6 @@ Changelog:
 Difficulty14:
 
 Info: The base for this mod is Difficulty13
-
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
 
 Changelog:
 
@@ -462,8 +434,6 @@ Difficulty15:
 Info: The base for this mod is Difficulty14
 
 Exported as: Difficulty3_Insane
-
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
 
 Changelog:
 
@@ -495,8 +465,6 @@ Difficulty16:
 
 Info: The base for this mod is Difficulty15
 
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
-
 Changelog:
 
 -> Looting gives a bit less resources
@@ -514,8 +482,6 @@ Changelog:
 Difficulty17:
 
 Info: The base for this mod is Difficulty16
-
-Recommended to install the following: RemasteredGameMapChanges or OriginalGameMapChanges
 
 Changelog:
 
@@ -544,13 +510,25 @@ Changelog:
 
 
 
+Difficulty18:
+
+Info: The base for this mod is Difficulty17
+
+Exported as: Difficulty4_Survivor
+
+Changelog:
+
+-> 
+
+
+
 *************************************************************************************************************************************************************
 The folowing mod is considered Map edits and must be loaded using TFC Installer
 *************************************************************************************************************************************************************
 
 
 
-RemasteredGameMapChanges && OriginalGameMapChanges:
+LegacyGameMapChanges && RemasteredGameMapChanges && OriginalGameMapChanges:
 
 Info: -
 
@@ -564,19 +542,22 @@ Changelog Version1:
 -> Created new custom groups (the name of this group will always start with "Custom_") in the LootTables_perobjectconfig.ini file for edits of Dollars found in Safes
 -> Reduced some Ammo found in Safes by 20%
 -> Further reduced some Ammo found in Safes by 10%-60%
-> Reduced Ammo found in some Machinegun pickups
+-> Reduced Ammo found in some Machinegun pickups
 -> Reduced Ammo found in Shotgun weapon to 2
 -> Reduced Ammo found in Spear Gun weapon to 5
 -> Reduced Ammo found in most Machinegun Ammo pickups to 16
 -> Reduced the Ammo found in some pickups
 -> Bouncer Big Daddy in the third area (Ryan Amusements) now gives less Dollars
 -> Some static Corpses give less Dollars
--> Hard difficulty: Eve cost multiplier increased from 1.3 to 1.45
+-> Hard difficulty: Eve cost multiplier increased from 1.3 to 1.4
 -> Hard difficulty: Dollar pickup multiplier decreased from 0.75 to 0.7 
 -> Player: maximum Dollars limit raised from 600 to 799
 -> Player: Rivet Gun Rivet Ammo maximum carry capacity increased from 60 to 72
 -> Player: Rivet Gun Trap Rivet Ammo maximum carry capacity increased from 24 to 36
 -> Player: Rivet Gun Heavy Rivet Ammo maximum carry capacity increased from 24 to 36
+-> Player: Hypnotiz Plasmid Eve cost increased by 30%.
+-> Player: Insect Swarm Plasmid Eve cost increased by 70%
+-> Player: Insect Swarm Plasmid damage decreased by 60%
 -> Updates the maximum ADAM given to the player for Saving the Little Sisters to be the same as Harvesting the Little Sisters:
   from: (4*160) + (8*200) + 80 + 120 + 250 = 2690
   to: (4*160) + (8*200) + 160 + 200 + 280 = 2880
