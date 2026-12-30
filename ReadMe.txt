@@ -483,13 +483,15 @@ Difficulty17:
 
 Info: The base for this mod is Difficulty16
 
+Exported as: Difficulty4_Survivor
+
 Changelog:
 
 -> Looting gives a bit less resources
 -> Reduced the Eve Hypo and First Aid Kit To Ease probabilities by 8% (there is less of a chance the enemies will drop these items)
 -> Reduced the Weapon Ammo To Ease probabilities by 8% (When low on Weapon Ammo, there is less of a chance the enemies will drop it)
 -> The cost of MedHypos and EveHypos is now calculated: BASE_COST * 2.18 * 1.28
--> Increased the BASE_COST for the Trap Spear and Rocket Spear Ammo by 25%
+-> Increased the BASE_COST for the Trap Spear and Rocket Spear Ammo by 20%
 -> The cost of all Ammo is now calculated: BASE_COST * 2.18
 -> The cost of all Consumables is now calculated: BASE_COST * 2.18 * 1.14
 -> Explosive Barrel damage decreased by 30%
@@ -514,11 +516,10 @@ Difficulty18:
 
 Info: The base for this mod is Difficulty17
 
-Exported as: Difficulty4_Survivor
-
 Changelog:
 
--> 
+-> Looting gives a bit less resources
+-> Explosive Barrel damage decreased by 5%
 
 
 
