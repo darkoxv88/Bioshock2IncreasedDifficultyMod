@@ -556,7 +556,7 @@ Changelog Version1:
 -> Player: Rivet Gun Rivet Ammo maximum carry capacity increased from 60 to 72
 -> Player: Rivet Gun Trap Rivet Ammo maximum carry capacity increased from 24 to 36
 -> Player: Rivet Gun Heavy Rivet Ammo maximum carry capacity increased from 24 to 36
--> Player: Hypnotiz Plasmid Eve cost increased by 30%.
+-> Player: Hypnotize Plasmid Eve cost increased by 30%.
 -> Player: Insect Swarm Plasmid Eve cost increased by 70%
 -> Player: Insect Swarm Plasmid damage decreased by 60%
 -> Updates the maximum ADAM given to the player for Saving the Little Sisters to be the same as Harvesting the Little Sisters:
